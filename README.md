@@ -20,6 +20,8 @@ Here are some ideas to get you started:
 - 💬 Ask me about anything
 - 📫 How to reach me: americorosagustavo@gmail.com or https://www.linkedin.com/in/gustavoamericorosa/
 
+![Visualizações](https://komarev.com/ghpvc/?username=Americo509)
+
  <div> 
   <a href="https://github.com/Americo509">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Americo509&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
@@ -35,6 +37,8 @@ Here are some ideas to get you started:
   <img align="center" alt="Gustavo-Mongo" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg'>
   <img align="center" alt="Gustavo-git" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg'>
   <img align="center" alt="Gustavo-github" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg'>
+  <img align="center" height="30" width="40" src='https://raw.githubusercontent.com/devicons/devicon/6910f0503efdd315c8f9b858234310c06e04d9c0/icons/tailwindcss/tailwindcss-original.svg'>
+  <img align="center" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg'>
 
 
 ##
