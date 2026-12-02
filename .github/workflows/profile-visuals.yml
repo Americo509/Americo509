@@ -28,8 +28,10 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Collect files
-        run: mv profile-3d-contrib dist/
+     - name: Collect files
+        run: |
+          sudo chown -R $USER:$USER dist
+          mv profile-3d-contrib dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
