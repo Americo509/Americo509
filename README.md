@@ -1,49 +1,66 @@
-<h1 align="center">Gustavo Américo Rosa</h1>
+<!-- Animated header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:16c79a&height=200&section=header&text=Gustavo%20Am%C3%A9rico%20Rosa&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Technical%20PO%20%C2%B7%20AppSec&descAlignY=58&descSize=16" />
+
 <p align="center">
-  <b>Software Engineer & Technical Product Owner · HealthTech · Moving into AppSec</b><br>
-  <sub>Brazil 🇧🇷 · Open to remote roles (BR & international)</sub>
+  <a href="https://github.com/Americo509">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=16C79A&center=true&vCenter=true&width=600&lines=Building+multi-tenant+SaaS+for+public+healthcare;Secure-by-design+%7C+Threat+modeling+%7C+DevSecOps;Spec-driven+dev+with+AI+agents;Open+to+remote+roles+%F0%9F%8C%8E" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gustavoamericorosa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:americorosagustavo@gmail.com"><img src="https://img.shields.io/badge/Email-111?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/gustavoamericorosa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:americorosagustavo@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=16C79A"></a>
 </p>
 
 ---
 
-### About
+### 👨‍💻 About
 
 I design and ship products end to end — from discovery and architecture to production.
-Today I'm the engineer and technical PO at **G6 Soluções Tech**, a HealthTech company, where I lead
+Today I'm the engineer and technical PO at **G6 Soluções Tech** (HealthTech), leading
 **CONECTA Plantão**: a multi-tenant SaaS for healthcare shift scheduling used by Brazilian municipalities.
 
-Before that I co-founded **YourBest** (on-demand beauty & wellness app) and led a legacy
-Delphi ERP → web migration.
+Previously co-founded **YourBest** (on-demand beauty & wellness app) and led a legacy Delphi ERP → web migration.
+Now steering toward **Application Security**: secure-by-design architecture, threat modeling and DevSecOps.
 
-I'm now steering my career toward **Application Security**: secure-by-design architecture,
-threat modeling, and DevSecOps pipelines.
-
-### What I'm working on
+<details>
+<summary><b>🔭 What I'm working on</b></summary>
+<br>
 
 - 🏥 **CONECTA Plantão** — multi-tenant scheduling platform for public healthcare (tenant isolation, RBAC, auditability)
 - 🔐 **zap-gateway** — self-hosted messaging gateway built as a DevSecOps showcase
-- 🤖 **Spec-Driven Development** — a 5-phase workflow for orchestrating AI coding agents with verifiable acceptance criteria
-- 📚 Studying AppSec: OWASP Top 10 / ASVS, threat modeling, SAST/DAST, secure CI/CD
+- 🤖 **Spec-Driven Development** — 5-phase workflow to orchestrate AI coding agents with verifiable acceptance criteria
+- 📚 AppSec studies: OWASP Top 10 / ASVS, threat modeling, SAST/DAST, secure CI/CD
 
-### Stack
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,tailwind,postgres,supabase,mongodb,docker,linux,git,githubactions&perline=12" />
+<details>
+<summary><b>🧭 How I work</b></summary>
+<br>
+
+- Spec before code — scope, acceptance criteria and risks first
+- Security and multi-tenancy as design constraints, not afterthoughts
+- AI agents as a force multiplier; humans own architecture and review
+
+</details>
+
+### 🛠 Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,tailwind,postgres,supabase,mongodb,docker,linux,git,githubactions&perline=12&theme=dark" />
 </p>
 
-**Security focus:** OWASP · threat modeling · secrets management · SAST/DAST · secure SDLC
+### 📈 Activity
 
-### How I work
+<!-- Generated daily by .github/workflows/profile-visuals.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-night-rainbow.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-gitblock.svg" />
+</picture>
 
-- Spec before code — clear scope, acceptance criteria, and risks first
-- Security and multi-tenancy as design constraints, not afterthoughts
-- AI agents as a force multiplier, with humans owning architecture and review
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake.svg" />
+</picture>
 
----
-
-<p align="center"><sub>Currently open to opportunities in Software Engineering and AppSec.</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16c79a,50:0f3460,100:0d1117&height=120&section=footer" />
