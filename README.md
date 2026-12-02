@@ -54,13 +54,13 @@ Now steering toward **Application Security**: secure-by-design architecture, thr
 
 <!-- Generated daily by .github/workflows/profile-visuals.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-night-rainbow.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-gitblock.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-night-rainbow.svg?v=2" />
+  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-gitblock.svg?v=2" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake-dark.svg?v=2" />
+  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake.svg?v=2" />
 </picture>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16c79a,50:0f3460,100:0d1117&height=120&section=footer" />
