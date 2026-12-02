@@ -1,50 +1,49 @@
-### Hi! I'm Gustavo Américo Rosa 👋
+<h1 align="center">Gustavo Américo Rosa</h1>
+<p align="center">
+  <b>Software Engineer & Technical Product Owner · HealthTech · Moving into AppSec</b><br>
+  <sub>Brazil 🇧🇷 · Open to remote roles (BR & international)</sub>
+</p>
 
-<!--
-**Americo509/Americo509** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavoamericorosa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:americorosagustavo@gmail.com"><img src="https://img.shields.io/badge/Email-111?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on Nevra Software
-- 🌱 I’m currently learning JavaScript & TypeScript
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
 
-- 🔭 I’m currently working on Nevra Software
-- 🌱 I’m currently learning JavaScript and TypeScript
-- 💬 Ask me about anything
-- 📫 How to reach me: americorosagustavo@gmail.com or https://www.linkedin.com/in/gustavoamericorosa/
+I design and ship products end to end — from discovery and architecture to production.
+Today I'm the engineer and technical PO at **G6 Soluções Tech**, a HealthTech company, where I lead
+**CONECTA Plantão**: a multi-tenant SaaS for healthcare shift scheduling used by Brazilian municipalities.
 
-![Visualizações](https://komarev.com/ghpvc/?username=Americo509)
+Before that I co-founded **YourBest** (on-demand beauty & wellness app) and led a legacy
+Delphi ERP → web migration.
 
- <div> 
-  <a href="https://github.com/Americo509">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Americo509&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Americo509&layout=compact&langs_count=7&theme=gotham"/>
-</div>
+I'm now steering my career toward **Application Security**: secure-by-design architecture,
+threat modeling, and DevSecOps pipelines.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gustavo-Node" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg'>
-  <img align="center" alt="Gustavo-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gustavo-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Gustavo-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gustavo-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gustavo-Mongo" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg'>
-  <img align="center" alt="Gustavo-git" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg'>
-  <img align="center" alt="Gustavo-github" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg'>
-  <img align="center" height="30" width="40" src='https://raw.githubusercontent.com/devicons/devicon/6910f0503efdd315c8f9b858234310c06e04d9c0/icons/tailwindcss/tailwindcss-original.svg'>
-  <img align="center" height="30" width="40" src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg'>
+### What I'm working on
 
+- 🏥 **CONECTA Plantão** — multi-tenant scheduling platform for public healthcare (tenant isolation, RBAC, auditability)
+- 🔐 **zap-gateway** — self-hosted messaging gateway built as a DevSecOps showcase
+- 🤖 **Spec-Driven Development** — a 5-phase workflow for orchestrating AI coding agents with verifiable acceptance criteria
+- 📚 Studying AppSec: OWASP Top 10 / ASVS, threat modeling, SAST/DAST, secure CI/CD
 
-##
+### Stack
 
- <a href="https://www.linkedin.com/in/gustavoamericorosa/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-  badge&logo=linkedin&logoColor=white" target="_blank">
- </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,tailwind,postgres,supabase,mongodb,docker,linux,git,githubactions&perline=12" />
+</p>
 
- 
-  ![Snake animation](https://github.com/Americo509/Americo509/blob/main/snake.svg)
+**Security focus:** OWASP · threat modeling · secrets management · SAST/DAST · secure SDLC
+
+### How I work
+
+- Spec before code — clear scope, acceptance criteria, and risks first
+- Security and multi-tenancy as design constraints, not afterthoughts
+- AI agents as a force multiplier, with humans owning architecture and review
+
+---
+
+<p align="center"><sub>Currently open to opportunities in Software Engineering and AppSec.</sub></p>
