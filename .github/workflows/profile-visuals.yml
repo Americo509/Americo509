@@ -28,7 +28,7 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-     - name: Collect files
+      - name: Collect files
         run: |
           sudo chown -R $USER:$USER dist
           mv profile-3d-contrib dist/
