@@ -2,9 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:16c79a&height=200&section=header&text=Gustavo%20Am%C3%A9rico%20Rosa&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Technical%20PO%20%C2%B7%20AppSec&descAlignY=58&descSize=16" />
 
 <p align="center">
-  <a href="https://github.com/Americo509">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=16C79A&center=true&vCenter=true&width=600&lines=Building+multi-tenant+SaaS+for+public+healthcare;Secure-by-design+%7C+Threat+modeling+%7C+DevSecOps;Spec-driven+dev+with+AI+agents;Open+to+remote+roles+%F0%9F%8C%8E" />
-  </a>
+  <img width="100%" src="./profile-terminal.svg" alt="Animated security-audit terminal introducing Gustavo Américo Rosa" />
 </p>
 
 <p align="center">
@@ -49,18 +47,5 @@ Now steering toward **Application Security**: secure-by-design architecture, thr
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,tailwind,postgres,supabase,mongodb,docker,linux,git,githubactions&perline=12&theme=dark" />
 </p>
-
-### 📈 Activity
-
-<!-- Generated daily by .github/workflows/profile-visuals.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-night-rainbow.svg?v=2" />
-  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/profile-3d-contrib/profile-gitblock.svg?v=2" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake-dark.svg?v=2" />
-  <img width="100%" src="https://raw.githubusercontent.com/Americo509/Americo509/output/github-snake.svg?v=2" />
-</picture>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16c79a,50:0f3460,100:0d1117&height=120&section=footer" />
